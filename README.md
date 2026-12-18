@@ -1,86 +1,35 @@
-# Hi there 👋 I'm Felipe Betancur
+# Hola, soy Felipe Betancur 👋
 
-Electronic Engineer • Musician • Embedded Systems Developer
+**Ingeniero electrónico · Aprende construyendo**
 
-I enjoy building technology that connects **electronics, Linux, music, and knowledge sharing**. My interests range from embedded systems and IoT to Linux performance analysis with **perf** and **eBPF**, as well as technical writing with **LaTeX** and modern documentation using **Astro**.
+Construyo en abierto herramientas que conectan electrónica, Linux, música y gestión del conocimiento. Documento lo que aprendo en español, con prototipos que se pueden probar, no solo leer.
 
----
+## 🚀 En qué estoy ahora
 
-## 🚀 Currently
+- 🧠 **[cerebro-emprendedor](https://github.com/felipebetancur/cerebro-emprendedor-free)** — sistema de control en Obsidian para startups y proyectos científicos: Lean Canvas, Science Lean Canvas, matriz TRL y nota diaria. Versión gratuita y abierta; la Pro llegará con mini-curso.
+- 🛠️ **[System Tools Lab](https://www.youtube.com/@SystemToolsLab)** — tutoriales de herramientas abiertas: Obsidian, eBPF, KiCad, QEMU y Linux.
+- 🥁 **[Druman](https://druman.netlify.app/)** — juguete musical vestible para niños: el cuerpo se vuelve música golpeando pads en brazos y piernas. Prototipo en validación (TRL6).
+- 🌱 Estudiando **eBPF y observabilidad en Linux**, con jardín digital en Obsidian.
 
-- 🌱 Learning **eBPF** and Linux observability
-- 🎛️ Developing **Druman**, a wearable musical IoMusT prototype
-- ✍️ Writing articles about Linux performance, eBPF and embedded systems
+## 📌 Proyectos destacados
 
----
+| Proyecto | Qué es |
+|---|---|
+| [cerebro-emprendedor-free](https://github.com/felipebetancur/cerebro-emprendedor-free) | Bóveda de Obsidian en español para mapear tu modelo de negocio |
+| [felipebetancur-blog](https://felipebetancur-blog.netlify.app/) | Mi blog: ingeniería, música, emprendimiento e IA |
+| [system_tools_lab-blog](https://system-tools-lab-blog.vercel.app/) | Blog técnico de herramientas open source |
 
-## 💻 Areas of Interest
+## 🧰 Con qué trabajo
 
-- Embedded Systems
-- Linux Performance Analysis
-- eBPF
-- Internet of Musical Things (IoMusT)
-- Music
-- Firmware Development
-- PCB Design
-- Audio Processing
-- Technical Documentation with LaTeX
-- Astro & Markdown
-- Personal knowledge management (PKM)
-- Second Brain
+- **Lenguajes:** C · C++ · Python · JavaScript
+- **Embebidos:** ESP32 · STM32 · Arduino · FreeRTOS
+- **Linux:** eBPF · perf · Git
+- **Documentación:** Obsidian · Markdown · LaTeX · Astro
 
----
+## 🤝 Conectemos
 
-## 🛠️ Technologies
-
-**Languages**
-
-`C` • `C++` • `Python` • `HTML`
-
-**Embedded**
-
-`ESP32` • `STM32` • `Arduino` • `FreeRTOS`
-
-**Linux**
-
-`perf` • `eBPF` • `Git`
-
-**Documentation**
-
-`LaTeX` • `Markdown` • `Astro`
-
----
-
-## 📌 Featured Projects
-
-🎛️ **[Druman](https://druman.netlify.app/)**
-
-Wearable musical IoT prototype that encourages movement and rhythm through interactive audio.
-
-
-
-📋 **[Lean Canvas for Obsidian](https://github.com/felipebetancur/lean-canvas-for-obsidian)**
-
-Spanish adaptation of a Lean Canvas template for Obsidian.
-
-🐧 **[Blog: systemtoolslab](https://system-tools-lab-blog.vercel.app/en/)**
-
-Articles and tutorials on technologies like eBPF, perf, QEMU, KVM, KiCAD, FreeCAD, among other powerful tools and software primarily open source. Content available in Spanish and English
-
----
-
-## 📚 Blog
-
-➡️ Visit my blog:
-
-**https://felipebetancur-blog.netlify.app**
-
----
-
-## 🤝 Let's Connect
-
-- 💼 LinkedIn: https://linkedin.com/in/oscar-felipe-betancur-lopera
-
-
----
+- 🌐 Blog: [felipebetancur-blog.netlify.app](https://felipebetancur-blog.netlify.app/)
+- ▶️ YouTube: [@SystemToolsLab](https://www.youtube.com/@SystemToolsLab)
+- 💼 LinkedIn: [oscar-felipe-betancur-lopera](https://www.linkedin.com/in/oscar-felipe-betancur-lopera/)
+- ☕ Apoya mi trabajo en abierto: [ko-fi.com/felipebetancur](https://ko-fi.com/felipebetancur)
 
